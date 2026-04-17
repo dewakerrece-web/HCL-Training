@@ -1,1 +1,2 @@
-enter readme
+just read it 
+
